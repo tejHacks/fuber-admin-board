@@ -1,0 +1,79 @@
+*   [33md38bc01[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mfrontend-admin/alo[m[33m)[m fixed a conflict
+[31m|[m[32m\[m  
+[31m|[m * [33m1afd14a[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Create nextjs.yml
+[31m|[m *   [33m2725a5a[m Fixed conflict changes in my code
+[31m|[m [33m|[m[34m\[m  
+[31m|[m [33m|[m *   [33mcfccb0d[m Merge pull request #7 from exodox-corp/frontend-admin/alo
+[31m|[m [33m|[m [35m|[m[36m\[m  
+[31m|[m * [35m|[m [36m\[m   [33m6e742fc[m Latest Changed made this week
+[31m|[m [1;31m|[m[1;32m\[m [35m\[m [36m\[m  
+* [1;31m|[m [1;32m|[m [35m|[m [36m|[m [33m0ce6b6e[m[33m ([m[1;31morigin/frontend-admin/alo[m[33m)[m added next.config and .eslintrc.json file to controll error builds
+[36m|[m [1;31m|[m[36m_[m[1;32m|[m[36m_[m[35m|[m[36m/[m  
+[36m|[m[36m/[m[1;31m|[m [1;32m|[m [35m|[m   
+* [1;31m|[m [1;32m|[m [35m|[m [33m1fc7979[m added finance & payment module
+* [1;31m|[m [1;32m|[m [35m|[m   [33m8ae9542[m fixed conflict on DashBoardHeader file
+[1;33m|[m[35m\[m [1;31m\[m [1;32m\[m [35m\[m  
+[1;33m|[m [35m|[m [1;31m|[m[35m_[m[1;32m|[m[35m/[m  
+[1;33m|[m [35m|[m[35m/[m[1;31m|[m [1;32m|[m   
+[1;33m|[m * [1;31m|[m [1;32m|[m   [33m563a4b2[m Merge pull request #6 from exodox-corp/frontend-admin/alo
+[1;33m|[m [1;31m|[m[1;36m\[m [1;31m\[m [1;32m\[m  
+[1;33m|[m [1;31m|[m [1;36m|[m[1;31m/[m [1;32m/[m  
+[1;33m|[m [1;31m|[m[1;31m/[m[1;36m|[m [1;32m|[m   
+[1;33m|[m [1;31m|[m * [1;32m|[m   [33mc2f9eb6[m Merge branch 'main' into frontend-admin/alo
+[1;33m|[m [1;31m|[m [1;32m|[m[1;31m\[m [1;32m\[m  
+[1;33m|[m [1;31m|[m [1;32m|[m[1;31m/[m [1;32m/[m  
+[1;33m|[m [1;31m|[m[1;31m/[m[1;32m|[m [1;32m/[m   
+[1;33m|[m [1;31m|[m [1;32m|[m[1;32m/[m    
+* [1;31m|[m [1;32m|[m [33m6b80b86[m fixed conflict issues
+* [1;31m|[m [1;32m|[m [33m2b74a11[m Resolved RidersStatCard merge conflict
+[33m|[m[1;31m\[m[1;31m|[m [1;32m|[m 
+[33m|[m * [1;32m|[m [33m349709a[m Checked the Folder again
+* [34m|[m [1;32m|[m [33mbc338fc[m Resolved merge conflicts - kept local changes
+[1;32m|[m[34m\[m[34m|[m [1;32m|[m 
+[1;32m|[m [34m|[m[1;32m/[m  
+[1;32m|[m[1;32m/[m[34m|[m   
+[1;32m|[m * [33m6bf3102[m Latest Fixed made to the Settings Page
+[1;32m|[m * [33m57ace73[m Added Settings Page, cooked up 2 Modals, will add the Last 2 soon, Currently working on it
+* [36m|[m [33mc001711[m completed the admin Review & feedback module
+[36m|[m[36m/[m  
+* [33m5af5b6f[m Latest commit
+*   [33me3ba1cc[m Merge pull request #5 from exodox-corp/frontend-admin/alo
+[1;31m|[m[1;32m\[m  
+[1;31m|[m *   [33mc27731c[m Merge branch 'main' into frontend-admin/alo
+[1;31m|[m [1;33m|[m[1;31m\[m  
+[1;31m|[m [1;33m|[m[1;31m/[m  
+[1;31m|[m[1;31m/[m[1;33m|[m   
+* [1;33m|[m [33m29b353b[m Changed
+* [1;33m|[m [33m8fe63d9[m Latest Commits Made and Added to the repo on the driver side, will add the driver details and all tomorrow:: Read the code and Fix if possible review @Alo
+* [1;33m|[m [33mfa6bf55[m Added Driver and README.md file, @Alo please check for feedback abeg
+* [1;33m|[m [33me3b26d6[m Fixed Duplicate Keys issue on the RecentRidesTable, fixed and sorted already
+* [1;33m|[m   [33mfae2bd7[m Merge pull request #4 from exodox-corp/frontend-admin/alo
+[1;35m|[m[1;36m\[m [1;33m\[m  
+* [1;36m\[m [1;33m\[m   [33m1e6493f[m Resolved merge conflicts after pull
+[31m|[m[32m\[m [1;36m\[m [1;33m\[m  
+[31m|[m * [1;36m\[m [1;33m\[m   [33m042a6be[m Merge pull request #3 from exodox-corp/frontend-admin/alo
+[31m|[m [33m|[m[34m\[m [1;36m\[m [1;33m\[m  
+* [33m|[m [34m|[m [1;36m|[m [1;33m|[m [33m0e96023[m Pushed back
+[33m|[m[33m/[m [34m/[m [1;36m/[m [1;33m/[m  
+* [34m|[m [1;36m|[m [1;33m|[m   [33m4a1295a[m Merge pull request #2 from exodox-corp/frontend-admin/alo
+[35m|[m[36m\[m [34m\[m [1;36m\[m [1;33m\[m  
+[35m|[m [36m|[m [34m|[m [1;36m|[m * [33m8aa416f[m Completed admin support center page
+[35m|[m [36m|[m [34m|[m [1;36m|[m * [33m89ea46e[m updated the support page
+[35m|[m [36m|[m [34m|[m [1;36m|[m * [33m495cd63[m updated support center
+[35m|[m [36m|[m [34m|[m [1;36m|[m[1;36m/[m  
+[35m|[m [36m|[m [34m|[m * [33mf2b55b6[m completed the trip management modules
+[35m|[m [36m|[m [34m|[m[34m/[m  
+[35m|[m [36m|[m * [33mb65802a[m completed the riders flow
+[35m|[m [36m|[m * [33m69b9924[m completed the adming login page
+[35m|[m [36m|[m[36m/[m  
+[35m|[m * [33m9b9a02a[m completed dashboard overview
+[35m|[m[35m/[m  
+* [33mf71d1df[m Updated: Installed Zustand and started writing report for the README.md file
+* [33m16964ee[m Latest commit:Added the newwer screens and added basic readme for the documentation of this webpage and its screens
+*   [33m1609570[m Merge pull request #1 from exodox-corp/frontend-admin/alo
+[1;31m|[m[1;32m\[m  
+[1;31m|[m * [33m545a059[m ...
+[1;31m|[m * [33mf1f68c9[m adjusted the folder structure
+[1;31m|[m[1;31m/[m  
+* [33md7dbc7b[m[33m ([m[1;32mmain[m[33m)[m added sidebar and topbar
+* [33m2d28acf[m first commit
